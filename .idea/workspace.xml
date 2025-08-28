@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="81948fd3-205c-4b20-adcd-be1fe3d871a3" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="31qtWPutXv8RuGdlLPck5BdpVXI" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.AreaOfCircle.executor": "Run",
+    "Application.Arthemetic.executor": "Run",
+    "Application.Calculator.executor": "Run",
+    "Application.DataType.executor": "Run",
+    "Application.DoWhile.executor": "Run",
+    "Application.ElseIf.executor": "Run",
+    "Application.EvenOdd.executor": "Run",
+    "Application.FactOfNum.executor": "Run",
+    "Application.FactorialOfNumber.executor": "Run",
+    "Application.ForLoop.executor": "Run",
+    "Application.IfElese.executor": "Run",
+    "Application.Input.executor": "Run",
+    "Application.IsLeapYear (1).executor": "Run",
+    "Application.IsLeapYear.executor": "Run",
+    "Application.IsPrime.executor": "Run",
+    "Application.LargestOfThree.executor": "Run",
+    "Application.Main.executor": "Run",
+    "Application.NegativeOrPositive.executor": "Run",
+    "Application.Numbers.executor": "Run",
+    "Application.Output.executor": "Run",
+    "Application.ProductOfTwo.executor": "Run",
+    "Application.Real.executor": "Run",
+    "Application.ReverseNumber.executor": "Run",
+    "Application.SquarePattern.executor": "Run",
+    "Application.SumAB.executor": "Run",
+    "Application.SumOfNumbers.executor": "Run",
+    "Application.SumOfOddEven.executor": "Run",
+    "Application.SumOfTwo.executor": "Run",
+    "Application.SwitchStatment.executor": "Run",
+    "Application.TaxCalculator.executor": "Run",
+    "Application.TernaryOperator.executor": "Run",
+    "Application.WhileLoop.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "deletionFromPopupRequiresConfirmation": "false",
+    "kotlin-language-version-configured": "true",
+    "onboarding.tips.debug.path": "C:/Users/Ankarlaptop/Desktop/apnaJava/src/Main.java",
+    "settings.editor.selected.configurable": "preferences.editor"
+  }
+}]]></component>
+  <component name="RunManager" selected="Application.FactorialOfNumber">
+    <configuration name="DoWhile" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="LoopsControll.DoWhile" />
+      <module name="apnaJava" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="LoopsControll.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="FactorialOfNumber" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="LoopsControll.FactorialOfNumber" />
+      <module name="apnaJava" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="LoopsControll.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="IsPrime" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="LoopsControll.IsPrime" />
+      <module name="apnaJava" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="LoopsControll.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MultiplicationTable" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="LoopsControll.MultiplicationTable" />
+      <module name="apnaJava" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="LoopsControll.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SumOfOddEven" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="LoopsControll.SumOfOddEven" />
+      <module name="apnaJava" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="LoopsControll.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.FactorialOfNumber" />
+        <item itemvalue="Application.MultiplicationTable" />
+        <item itemvalue="Application.SumOfOddEven" />
+        <item itemvalue="Application.IsPrime" />
+        <item itemvalue="Application.DoWhile" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="81948fd3-205c-4b20-adcd-be1fe3d871a3" name="Changes" comment="" />
+      <created>1756263464452</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1756263464452</updated>
+    </task>
+    <servers />
+  </component>
+</project>
