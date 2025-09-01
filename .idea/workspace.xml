@@ -4,7 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="81948fd3-205c-4b20-adcd-be1fe3d871a3" name="Changes" comment="" />
+    <list default="true" id="81948fd3-205c-4b20-adcd-be1fe3d871a3" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/LoopsControll/FactorialOfNumber.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/LoopsControll/FactorialOfNumber.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -17,64 +21,111 @@
       </list>
     </option>
   </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/src/ArrayListDemo1.java" root0="SKIP_HIGHLIGHTING" />
+  </component>
   <component name="ProjectColorInfo">{
   &quot;customColor&quot;: &quot;&quot;,
   &quot;associatedIndex&quot;: 6
 }</component>
   <component name="ProjectId" id="31qtWPutXv8RuGdlLPck5BdpVXI" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.AreaOfCircle.executor": "Run",
-    "Application.Arthemetic.executor": "Run",
-    "Application.Calculator.executor": "Run",
-    "Application.DataType.executor": "Run",
-    "Application.DoWhile.executor": "Run",
-    "Application.ElseIf.executor": "Run",
-    "Application.EvenOdd.executor": "Run",
-    "Application.FactOfNum.executor": "Run",
-    "Application.FactorialOfNumber.executor": "Run",
-    "Application.ForLoop.executor": "Run",
-    "Application.IfElese.executor": "Run",
-    "Application.Input.executor": "Run",
-    "Application.IsLeapYear (1).executor": "Run",
-    "Application.IsLeapYear.executor": "Run",
-    "Application.IsPrime.executor": "Run",
-    "Application.LargestOfThree.executor": "Run",
-    "Application.Main.executor": "Run",
-    "Application.NegativeOrPositive.executor": "Run",
-    "Application.Numbers.executor": "Run",
-    "Application.Output.executor": "Run",
-    "Application.ProductOfTwo.executor": "Run",
-    "Application.Real.executor": "Run",
-    "Application.ReverseNumber.executor": "Run",
-    "Application.SquarePattern.executor": "Run",
-    "Application.SumAB.executor": "Run",
-    "Application.SumOfNumbers.executor": "Run",
-    "Application.SumOfOddEven.executor": "Run",
-    "Application.SumOfTwo.executor": "Run",
-    "Application.SwitchStatment.executor": "Run",
-    "Application.TaxCalculator.executor": "Run",
-    "Application.TernaryOperator.executor": "Run",
-    "Application.WhileLoop.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "deletionFromPopupRequiresConfirmation": "false",
-    "kotlin-language-version-configured": "true",
-    "onboarding.tips.debug.path": "C:/Users/Ankarlaptop/Desktop/apnaJava/src/Main.java",
-    "settings.editor.selected.configurable": "preferences.editor"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.AreaOfCircle.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ArrayLinearSearch.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ArrayListDemo1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Arthemetic.executor&quot;: &quot;Run&quot;,
+    &quot;Application.AverageOfThree.executor&quot;: &quot;Run&quot;,
+    &quot;Application.BinarySearch.executor&quot;: &quot;Run&quot;,
+    &quot;Application.BinaryToDecimal.executor&quot;: &quot;Run&quot;,
+    &quot;Application.BinomialCoffecient.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ButterflyPattern.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Calculator.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CharacterPattern.executor&quot;: &quot;Run&quot;,
+    &quot;Application.DataType.executor&quot;: &quot;Run&quot;,
+    &quot;Application.DecimalToBinary.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Demo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.DeoMethod.executor&quot;: &quot;Run&quot;,
+    &quot;Application.DiamondPattern.executor&quot;: &quot;Run&quot;,
+    &quot;Application.DoWhile.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ElseIf.executor&quot;: &quot;Run&quot;,
+    &quot;Application.EvenOdd.executor&quot;: &quot;Run&quot;,
+    &quot;Application.FactOfNum.executor&quot;: &quot;Run&quot;,
+    &quot;Application.FactorialOfNumber.executor&quot;: &quot;Run&quot;,
+    &quot;Application.FloydsTriangle.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ForLoop.executor&quot;: &quot;Run&quot;,
+    &quot;Application.HalfPyramid.executor&quot;: &quot;Run&quot;,
+    &quot;Application.HollowRombus.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Hollow_rectangle.executor&quot;: &quot;Run&quot;,
+    &quot;Application.IfElese.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Input.executor&quot;: &quot;Run&quot;,
+    &quot;Application.InvertedHalfPyramidNum.executor&quot;: &quot;Run&quot;,
+    &quot;Application.InvertedRoatedHalf.executor&quot;: &quot;Run&quot;,
+    &quot;Application.InvertedStars.executor&quot;: &quot;Run&quot;,
+    &quot;Application.IsEven.executor&quot;: &quot;Run&quot;,
+    &quot;Application.IsLeapYear (1).executor&quot;: &quot;Run&quot;,
+    &quot;Application.IsLeapYear.executor&quot;: &quot;Run&quot;,
+    &quot;Application.IsPalindrome.executor&quot;: &quot;Run&quot;,
+    &quot;Application.IsPrime.executor&quot;: &quot;Run&quot;,
+    &quot;Application.LargestElement.executor&quot;: &quot;Run&quot;,
+    &quot;Application.LargestOfThree.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.NegativeOrPositive.executor&quot;: &quot;Run&quot;,
+    &quot;Application.NumberPyramid.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Numbers.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Output.executor&quot;: &quot;Run&quot;,
+    &quot;Application.PairsInArray.executor&quot;: &quot;Run&quot;,
+    &quot;Application.PalindromicNumber.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Pattern.executor&quot;: &quot;Run&quot;,
+    &quot;Application.PrintPrime.executor&quot;: &quot;Run&quot;,
+    &quot;Application.PrintSubarray.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ProductOfTwo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Real.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ReverseArray.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ReverseNumber.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SolidRombus.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SomOfDigits.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SquarePattern.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SumAB.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SumOfNumbers.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SumOfOddEven.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SumOfTwo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Swap.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SwitchStatment.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TaxCalculator.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TernaryOperator.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Test.executor&quot;: &quot;Run&quot;,
+    &quot;Application.WhileLoop.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Zero_one_triangle.executor&quot;: &quot;Run&quot;,
+    &quot;Application.main.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;deletionFromPopupRequiresConfirmation&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/Ankarlaptop/Desktop/apnaJava/src/Main.java&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.editor&quot;
   }
-}]]></component>
-  <component name="RunManager" selected="Application.FactorialOfNumber">
-    <configuration name="DoWhile" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="LoopsControll.DoWhile" />
+}</component>
+  <component name="RunManager" selected="Application.ReverseArray">
+    <configuration name="BinarySearch" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Array.BinarySearch" />
       <module name="apnaJava" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="LoopsControll.*" />
+          <option name="PATTERN" value="Array.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -82,12 +133,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="FactorialOfNumber" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="LoopsControll.FactorialOfNumber" />
+    <configuration name="LargestElement" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Array.LargestElement" />
       <module name="apnaJava" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="LoopsControll.*" />
+          <option name="PATTERN" value="Array.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -95,12 +146,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="IsPrime" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="LoopsControll.IsPrime" />
+    <configuration name="PairsInArray" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Array.PairsInArray" />
       <module name="apnaJava" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="LoopsControll.*" />
+          <option name="PATTERN" value="Array.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -108,12 +159,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="MultiplicationTable" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="LoopsControll.MultiplicationTable" />
+    <configuration name="PrintSubarray" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Array.PrintSubarray" />
       <module name="apnaJava" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="LoopsControll.*" />
+          <option name="PATTERN" value="Array.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -121,12 +172,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="SumOfOddEven" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="LoopsControll.SumOfOddEven" />
+    <configuration name="ReverseArray" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Array.ReverseArray" />
       <module name="apnaJava" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="LoopsControll.*" />
+          <option name="PATTERN" value="Array.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -136,11 +187,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.FactorialOfNumber" />
-        <item itemvalue="Application.MultiplicationTable" />
-        <item itemvalue="Application.SumOfOddEven" />
-        <item itemvalue="Application.IsPrime" />
-        <item itemvalue="Application.DoWhile" />
+        <item itemvalue="Application.ReverseArray" />
+        <item itemvalue="Application.PrintSubarray" />
+        <item itemvalue="Application.PairsInArray" />
+        <item itemvalue="Application.BinarySearch" />
+        <item itemvalue="Application.LargestElement" />
       </list>
     </recent_temporary>
   </component>
@@ -153,5 +204,20 @@
       <updated>1756263464452</updated>
     </task>
     <servers />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/src/Array/PrintSubarray.java</url>
+          <line>3</line>
+          <properties class="Array.PrintSubarray" method="main">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>
