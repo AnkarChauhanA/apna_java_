@@ -5,9 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="81948fd3-205c-4b20-adcd-be1fe3d871a3" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/LoopsControll/FactorialOfNumber.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/LoopsControll/FactorialOfNumber.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ArrayListDemo1.java" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -25,7 +24,7 @@
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="HighlightingSettingsPerFile">
-    <setting file="file://$PROJECT_DIR$/src/ArrayListDemo1.java" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/src/CollectionDemo2.java" root0="SKIP_HIGHLIGHTING" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;customColor&quot;: &quot;&quot;,
@@ -52,10 +51,12 @@
     &quot;Application.ButterflyPattern.executor&quot;: &quot;Run&quot;,
     &quot;Application.Calculator.executor&quot;: &quot;Run&quot;,
     &quot;Application.CharacterPattern.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CollectionDemo2.executor&quot;: &quot;Run&quot;,
     &quot;Application.DataType.executor&quot;: &quot;Run&quot;,
     &quot;Application.DecimalToBinary.executor&quot;: &quot;Run&quot;,
     &quot;Application.Demo.executor&quot;: &quot;Run&quot;,
     &quot;Application.DeoMethod.executor&quot;: &quot;Run&quot;,
+    &quot;Application.DiagonalSum.executor&quot;: &quot;Run&quot;,
     &quot;Application.DiamondPattern.executor&quot;: &quot;Run&quot;,
     &quot;Application.DoWhile.executor&quot;: &quot;Run&quot;,
     &quot;Application.ElseIf.executor&quot;: &quot;Run&quot;,
@@ -80,6 +81,7 @@
     &quot;Application.LargestElement.executor&quot;: &quot;Run&quot;,
     &quot;Application.LargestOfThree.executor&quot;: &quot;Run&quot;,
     &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MaxSubarraySum.executor&quot;: &quot;Run&quot;,
     &quot;Application.NegativeOrPositive.executor&quot;: &quot;Run&quot;,
     &quot;Application.NumberPyramid.executor&quot;: &quot;Run&quot;,
     &quot;Application.Numbers.executor&quot;: &quot;Run&quot;,
@@ -93,8 +95,10 @@
     &quot;Application.Real.executor&quot;: &quot;Run&quot;,
     &quot;Application.ReverseArray.executor&quot;: &quot;Run&quot;,
     &quot;Application.ReverseNumber.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Search.executor&quot;: &quot;Run&quot;,
     &quot;Application.SolidRombus.executor&quot;: &quot;Run&quot;,
     &quot;Application.SomOfDigits.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SpiralMatrix.executor&quot;: &quot;Run&quot;,
     &quot;Application.SquarePattern.executor&quot;: &quot;Run&quot;,
     &quot;Application.SumAB.executor&quot;: &quot;Run&quot;,
     &quot;Application.SumOfNumbers.executor&quot;: &quot;Run&quot;,
@@ -105,6 +109,7 @@
     &quot;Application.TaxCalculator.executor&quot;: &quot;Run&quot;,
     &quot;Application.TernaryOperator.executor&quot;: &quot;Run&quot;,
     &quot;Application.Test.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TrappedRainWater.executor&quot;: &quot;Run&quot;,
     &quot;Application.WhileLoop.executor&quot;: &quot;Run&quot;,
     &quot;Application.Zero_one_triangle.executor&quot;: &quot;Run&quot;,
     &quot;Application.main.executor&quot;: &quot;Run&quot;,
@@ -119,13 +124,20 @@
     &quot;settings.editor.selected.configurable&quot;: &quot;preferences.editor&quot;
   }
 }</component>
-  <component name="RunManager" selected="Application.ReverseArray">
-    <configuration name="BinarySearch" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Array.BinarySearch" />
+  <component name="RunManager" selected="Application.Main">
+    <configuration name="CollectionDemo2" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="CollectionDemo2" />
+      <module name="apnaJava" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DiagonalSum" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Array2D.DiagonalSum" />
       <module name="apnaJava" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Array.*" />
+          <option name="PATTERN" value="Array2D.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -133,12 +145,19 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="LargestElement" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Array.LargestElement" />
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Main" />
+      <module name="apnaJava" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Search" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Array2D.Search" />
       <module name="apnaJava" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Array.*" />
+          <option name="PATTERN" value="Array2D.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -146,38 +165,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="PairsInArray" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Array.PairsInArray" />
+    <configuration name="SpiralMatrix" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Array2D.SpiralMatrix" />
       <module name="apnaJava" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Array.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="PrintSubarray" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Array.PrintSubarray" />
-      <module name="apnaJava" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="Array.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="ReverseArray" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Array.ReverseArray" />
-      <module name="apnaJava" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="Array.*" />
+          <option name="PATTERN" value="Array2D.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -187,11 +180,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.ReverseArray" />
-        <item itemvalue="Application.PrintSubarray" />
-        <item itemvalue="Application.PairsInArray" />
-        <item itemvalue="Application.BinarySearch" />
-        <item itemvalue="Application.LargestElement" />
+        <item itemvalue="Application.Main" />
+        <item itemvalue="Application.DiagonalSum" />
+        <item itemvalue="Application.SpiralMatrix" />
+        <item itemvalue="Application.Search" />
+        <item itemvalue="Application.CollectionDemo2" />
       </list>
     </recent_temporary>
   </component>
